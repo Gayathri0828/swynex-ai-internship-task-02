@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Retrieve password reset reference answer,Retrieved answer: Use account settings to request a reset.,PASS,Retrieved record: CASE-0001
+T02,Missing or empty input,Reject empty question,Please enter a question.,PASS,Empty input rejection verified.
+T03,Constraint violation,Abstain when no relevant evidence exists,No sufficiently relevant verified answer was found.,PASS,No evidence returned; similarity: 0.0
